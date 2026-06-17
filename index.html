@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Student Management Console</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Student Management Console</h1>
+
+      <div id="console" class="console" aria-live="polite"></div>
+
+      <div class="controls">
+        <input id="cmdInput" placeholder="Enter command (help)" />
+        <button id="runBtn">Run</button>
+        <button id="addSample">Add Sample Students</button>
+        <button id="exportBtn">Export</button>
+        <button id="importBtn">Import</button>
+        <input id="fileInput" type="file" accept="application/json" style="display:none" />
+      </div>
+
+      <section class="cheat">
+        <h3>Commands</h3>
+        <ul>
+          <li><b>add name,age,grade</b> — add a student</li>
+          <li><b>list</b> — list students</li>
+          <li><b>view id</b> — view student</li>
+          <li><b>update id field value</b> — update a field</li>
+          <li><b>delete id</b> — delete student</li>
+          <li><b>export</b> / <b>import</b> — backup/restore JSON</li>
+        </ul>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

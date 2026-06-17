@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Alice Johnson", "age": 20, "grade": "A" },
+  { "id": 2, "name": "Bob Smith", "age": 19, "grade": "B" },
+  { "id": 3, "name": "Clara Li", "age": 21, "grade": "A-" }
+]
