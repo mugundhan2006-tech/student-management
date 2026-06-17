@@ -1,17 +1,23 @@
-# Student Management Console
+# Bank Management App
 
-Simple console-like student management app implemented with HTML/CSS/JS.
+Simple HTML/CSS/JS frontend with a Node.js + Express backend that stores accounts in a JSON file.
 
-Features:
-- Add, list, view, update and delete students
-- Persistent storage using `localStorage`
-- Export/Import JSON backup
+Run:
 
-Usage:
-1. Open [student-management/index.html](student-management/index.html) in your browser.
-2. Use the input to type commands such as `add John Doe,20,A`, `list`, `view 1`, `update 1 name Jane`, `delete 2`, `export`, `import`.
+1. Install dependencies
 
-Files:
-- `index.html` — UI and console
-- `style.css` — simple styling
-- `app.js` — OOP models and command handler
+```bash
+npm install
+```
+
+2. Start server
+
+```bash
+npm start
+```
+
+3. Open http://localhost:3000
+
+Notes:
+- Accounts are persisted to `data/customers.json`.
+- PINs are hashed using `bcryptjs` before storage.
